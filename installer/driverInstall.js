@@ -325,7 +325,7 @@ function installPreCompiledBinary() {
         ODBC_BINDINGS_V14 = 'build/Release/odbc_bindings_win64.node.14.17.5';
         ODBC_BINDINGS_V18 = 'build/Release/odbc_bindings_win64.node.18.17.0';
         ODBC_BINDINGS_V24 = 'build/Release/odbc_bindings_win64.node.24.14.1';
-        ODBC_BINDINGS_V26 = 'build/Release/odbc_bindings_win64.node.26.3.0';
+        ODBC_BINDINGS_V26 = 'build/Release/odbc_bindings_win64.node.26.10.0';
     }
     else if (platform = 'linux') {
         // Linux node binary names should update here.
@@ -336,7 +336,7 @@ function installPreCompiledBinary() {
         ODBC_BINDINGS_V14 = 'build/Release/odbc_bindings_linux.node.14.17.5';
         ODBC_BINDINGS_V18 = 'build/Release/odbc_bindings_linux.node.18.17.0';
         ODBC_BINDINGS_V24 = 'build/Release/odbc_bindings_linux.node.24.14.1';
-        ODBC_BINDINGS_V26 = 'build/Release/odbc_bindings_linux.node.26.3.0';
+        ODBC_BINDINGS_V26 = 'build/Release/odbc_bindings_linux.node.26.10.0';
     }
 
     /*
